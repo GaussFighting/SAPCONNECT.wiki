@@ -31,7 +31,7 @@ Po przypięciu wasza ulubiona aplikacja zniknie z listy, ale bez paniki! Jest tu
  Numer ticketu z Zendeska nie jest przypisany w SAP lub dane nie zostały jeszcze wprowadzone do SAPa.
 
 4. Schemat działania aplikacji 
-![image](https://github.com/user-attachments/assets/0a659c35-659c-407b-9f4b-225c246fa2b8)
+![image](https://github.com/user-attachments/assets/5959ca85-3f5f-4846-94f2-0f9009e6a2ed)
 Aplikacja wykorzystuje ZCLI (Zendesk Command Line Interface) do utworzenia i osadzenia aplikacji w środowisku Zendesk. Aplikacja pobiera numer ticketu i przesyła go do aplikacji typu serverless, hostowanej na platformie Netlify, która jest osadzona w interfejsie Zendesk za pomocą iframe.
 Następnie aplikacja Netlify wysyła zapytanie do dedykowanego endpointu, który obsługuje logowanie – weryfikując login i hasło. Po pomyślnej autoryzacji zwracany jest token uwierzytelniający. Ten token jest wykorzystywany do komunikacji z kolejnymi endpointami, które zwracają potrzebne dane. Finalnie dane są przetwarzane i wyświetlane w aplikacji Netlify, która z kolei prezentuje je użytkownikom w Zendesku.
 
